@@ -1,6 +1,9 @@
 name = "loanos-web"
 compatibility_date = "2026-01-01"
 
+[build]
+command = "bash scripts/cloudflare-build.sh"
+
 [assets]
 directory = "./build/web"
 not_found_handling = "single-page-application"
