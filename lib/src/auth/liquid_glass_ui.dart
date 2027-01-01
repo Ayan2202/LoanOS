@@ -457,9 +457,11 @@ class _GlassTextFieldState extends State<GlassTextField> {
             ),
             cursorColor: const Color(0xFF38BDF8),
             decoration: InputDecoration(
+              filled: false,
+              fillColor: Colors.transparent,
               hintText: widget.hint,
               hintStyle: TextStyle(
-                color: Colors.white.withValues(alpha: 0.42),
+                color: Colors.white.withValues(alpha: 0.45),
                 fontSize: 14.5,
                 fontWeight: FontWeight.w400,
               ),
@@ -468,10 +470,14 @@ class _GlassTextFieldState extends State<GlassTextField> {
                 size: 20,
                 color: _focused
                     ? const Color(0xFF38BDF8)
-                    : Colors.white.withValues(alpha: 0.65),
+                    : Colors.white.withValues(alpha: 0.72),
               ),
               suffixIcon: widget.suffixIcon,
               border: InputBorder.none,
+              enabledBorder: InputBorder.none,
+              focusedBorder: InputBorder.none,
+              errorBorder: InputBorder.none,
+              focusedErrorBorder: InputBorder.none,
               contentPadding: const EdgeInsets.symmetric(
                 horizontal: 16,
                 vertical: 15,
